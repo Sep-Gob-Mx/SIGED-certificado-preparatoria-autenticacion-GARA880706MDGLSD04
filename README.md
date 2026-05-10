@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-GARA880706MDGLSD04
+GARA880706MDGLSD04
